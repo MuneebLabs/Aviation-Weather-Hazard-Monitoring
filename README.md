@@ -28,7 +28,7 @@ Here are some examples of major airports in Pakistan:
 | Allama Iqbal International Airport | Lahore | `OPLA` | `LHE` |
 | Jinnah International Airport | Karachi | `OPKC` | `KHI` |
 
-💡 **Tip:** Use the ICAO codes (e.g., `OPIS`, `OPLA`) when searching for airport METAR/TAF reports. IATA codes are included for reference.
+💡 **Tip:** Use ICAO codes (e.g., `OPIS`, `OPLA`) when searching for airport METAR/TAF reports. IATA codes are included for reference.
 
 ## ⚠️ Aviation Hazard Monitoring
 
@@ -66,27 +66,29 @@ git clone https://github.com/MuneebLabs/Aviation-Weather-Hazard-Monitoring.git
 cd Aviation-Weather-Hazard-Monitoring
 ```
 
-### 3. Install Dependencies
+### 3. Install Required Libraries
 
 ```bash
-pip install -r requirements.txt
+pip install requests pillow
 ```
+
+**Note:** Tkinter is included with most standard Python installations.
 
 ### 4. Run the Application
 
 ```bash
-python WeatherITproject.py
+python aviation_weather.py
 ```
 
 ## 📸 Application Overview
 
 The application provides a desktop dashboard for checking:
 
-- Current weather conditions.
-- Aviation hazard alerts.
-- 5-day weather forecasts.
-- Airport METAR and TAF reports.
-- Previous weather searches.
+- 🌤️ Current weather conditions.
+- ⚠️ Aviation hazard alerts.
+- 📅 5-day weather forecasts.
+- 🛫 Airport METAR and TAF reports.
+- 🕘 Previous weather searches.
 
 ## 🎓 Project Information
 
