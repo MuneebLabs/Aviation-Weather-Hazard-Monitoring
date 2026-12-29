@@ -82,7 +82,7 @@ This project was developed for educational purposes. Its simplified hazard detec
 
 **Muneeb**
 
-[GitHub Profile](https://github.com/YOUR-USERNAME)
+[GitHub Profile](https://github.com/MuneebLabs)
 
 ---
 
