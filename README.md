@@ -1,19 +1,34 @@
 # ✈️ Aviation Weather Hazard Monitoring System
 
-A Python-based desktop application developed as an Introduction to Information Technology (IT) project. It provides real-time weather information, aviation weather hazard alerts, weather forecasts, and airport METAR/TAF reports through a graphical user interface.
+A Python-based desktop application developed as an Introduction to Information Technology (IT) project. It provides real-time weather information, aviation weather hazard alerts, weather forecasts, and airport METAR/TAF reports through an interactive graphical user interface.
 
 ## 🚀 Features
 
-- **Real-Time Weather Monitoring:** Retrieve current weather information for any city.
-- **Aviation Hazard Detection:** Identify potential aviation weather hazards based on weather conditions.
-- **5-Day Weather Forecast:** View upcoming weather conditions.
-- **METAR & TAF Reports:** Retrieve aviation weather reports using ICAO airport codes.
-- **Wind Speed Conversion:** Display wind speed in knots.
-- **Visibility Monitoring:** Check visibility conditions and identify potential IFR conditions.
-- **Search History:** Save previous weather searches and view or clear search history.
-- **Weather Icons:** Display weather conditions using OpenWeatherMap icons.
-- **Interactive GUI:** User-friendly desktop interface built with Tkinter.
-- **Dark Theme:** Modern interface with teal accents and animated button effects.
+- 🌤️ **Real-Time Weather Monitoring:** Retrieve current weather information for any city.
+- ⚠️ **Aviation Hazard Detection:** Identify potential aviation weather hazards based on weather conditions.
+- 📅 **5-Day Weather Forecast:** View upcoming weather conditions.
+- 🛫 **METAR & TAF Reports:** Retrieve aviation weather reports using ICAO airport codes.
+- 💨 **Wind Speed Conversion:** Display wind speed in knots.
+- 👁️ **Visibility Monitoring:** Check visibility conditions and identify potential IFR conditions.
+- 🕘 **Search History:** Save previous weather searches and view or clear search history.
+- 🌦️ **Weather Icons:** Display weather conditions using OpenWeatherMap icons.
+- 🖥️ **Interactive GUI:** User-friendly desktop interface built with Tkinter.
+- 🌙 **Dark Theme:** Modern interface with teal accents and animated button effects.
+
+## 🇵🇰 Example Pakistani Airport Codes
+
+The application uses **ICAO airport codes** to retrieve METAR and TAF reports.
+
+Here are some examples of major airports in Pakistan:
+
+| Airport | City | ICAO Code | IATA Code |
+|---|---|---|---|
+| Faisalabad International Airport | Faisalabad | `OPFA` | `LYP` |
+| Islamabad International Airport | Islamabad | `OPIS` | `ISB` |
+| Allama Iqbal International Airport | Lahore | `OPLA` | `LHE` |
+| Jinnah International Airport | Karachi | `OPKC` | `KHI` |
+
+💡 **Tip:** Use the ICAO codes (e.g., `OPIS`, `OPLA`) when searching for airport METAR/TAF reports. IATA codes are included for reference.
 
 ## ⚠️ Aviation Hazard Monitoring
 
@@ -30,34 +45,34 @@ The application checks for several potential aviation weather hazards:
 
 ## 🛠️ Technologies Used
 
-- Python
-- Tkinter
-- Requests
-- Pillow (PIL)
-- OpenWeatherMap API
-- Aviation Weather API
+- 🐍 Python
+- 🖥️ Tkinter
+- 🌐 Requests
+- 🖼️ Pillow (PIL)
+- ☁️ OpenWeatherMap API
+- ✈️ Aviation Weather API
 
 ## 📦 Installation
 
-1. Clone the repository:
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Aviation-Weather-Hazard-Monitoring.git
+git clone https://github.com/MuneebLabs/Aviation-Weather-Hazard-Monitoring.git
 ```
 
-2. Navigate to the project folder:
+### 2. Navigate to the Project Folder
 
 ```bash
 cd Aviation-Weather-Hazard-Monitoring
 ```
 
-3. Install dependencies:
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Run the application:
+### 4. Run the Application
 
 ```bash
 python WeatherITproject.py
@@ -65,7 +80,13 @@ python WeatherITproject.py
 
 ## 📸 Application Overview
 
-The application provides a desktop dashboard for checking weather conditions, aviation hazard alerts, forecasts, and airport weather reports.
+The application provides a desktop dashboard for checking:
+
+- Current weather conditions.
+- Aviation hazard alerts.
+- 5-day weather forecasts.
+- Airport METAR and TAF reports.
+- Previous weather searches.
 
 ## 🎓 Project Information
 
@@ -82,8 +103,7 @@ This project was developed for educational purposes. Its simplified hazard detec
 
 **Muneeb**
 
-[GitHub Profile](https://github.com/MuneebLabs)
+🎓 BS Avionics Engineering Student  
+💻 Python & Aviation Technology Enthusiast
 
----
-
-*Exploring the intersection of Python, technology, and aviation.*
+🔗 [GitHub Profile](https://github.com/MuneebLabs)
