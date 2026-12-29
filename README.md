@@ -57,23 +57,11 @@ cd Aviation-Weather-Hazard-Monitoring
 pip install -r requirements.txt
 ```
 
-4. Configure your OpenWeatherMap API key using an environment variable.
-
-5. Run the application:
+4. Run the application:
 
 ```bash
 python WeatherITproject.py
 ```
-
-## 🔑 API Configuration
-
-This project requires an OpenWeatherMap API key.
-
-Create an account at [OpenWeatherMap](https://openweathermap.org/api) and obtain your API key.
-
-Set the `OPENWEATHER_API_KEY` environment variable before running the application.
-
-Never upload API keys or other private credentials to GitHub.
 
 ## 📸 Application Overview
 
